@@ -1,0 +1,174 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      font-family: 'Segoe UI', Arial, sans-serif; 
+      background: #0a0e1a; 
+      color: #e0e0e0; 
+      line-height: 1.6; 
+    }
+    /* Navigation Header */
+    .navbar {
+      background: rgba(10, 14, 26, 0.95);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid #24325a;
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #6366f1;
+    }
+    .nav-menu {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .nav-link {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: all 0.3s;
+    }
+    .nav-link:hover {
+      background: #1e2a5e;
+      color: white;
+    }
+    .home-btn button {
+      background: #6366f1;
+      color: white;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      position: relative;
+    }
+    .home-btn button:hover {
+      background: #4f46e5;
+      transform: scale(1.05);
+    }
+
+    /* Hero */
+    .hero { 
+      background: linear-gradient(135deg, #1e2a5e, #6b4eff); 
+      color: white; 
+      text-align: center; 
+      padding: 100px 20px 80px; 
+    }
+    .container { 
+      max-width: 1200px; 
+      margin: 0 auto; 
+      padding: 50px 20px; 
+    }
+    h1 { font-size: 3rem; margin-bottom: 12px; }
+    p.subtitle { font-size: 1.35rem; opacity: 0.9; }
+    .categories { 
+      display: grid; 
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); 
+      gap: 32px; 
+      margin-top: 40px; 
+    }
+    .category-card { 
+      background: #121827; 
+      border-radius: 18px; 
+      overflow: hidden; 
+      box-shadow: 0 15px 35px rgba(0,0,0,0.4); 
+      transition: all 0.3s; 
+      border: 1px solid #2a3a6b;
+    }
+    .category-card:hover { 
+      transform: translateY(-12px); 
+      box-shadow: 0 25px 50px rgba(107, 78, 255, 0.25); 
+    }
+    .category-header { 
+      padding: 28px; 
+      background: linear-gradient(135deg, #1e2a5e, #4c3dff); 
+      color: white; 
+    }
+    .category-header h2 { margin: 0; font-size: 1.75rem; }
+    .course-list { padding: 0; }
+    .course-item { 
+      padding: 26px 28px; 
+      border-bottom: 1px solid #24325a; 
+      transition: background 0.3s;
+    }
+    .course-item:last-child { border-bottom: none; }
+    .course-item:hover { background: #1a233f; }
+    .course-name { 
+      font-weight: 700; 
+      color: #ffffff; 
+      font-size: 1.15rem; 
+      margin-bottom: 8px; 
+    }
+    .course-desc { 
+      color: #b0b8d0; 
+      font-size: 0.97rem; 
+      margin-bottom: 14px; 
+    }
+    .course-meta { 
+      display: flex; 
+      flex-wrap: wrap; 
+      gap: 14px; 
+      align-items: center; 
+      margin-bottom: 16px; 
+    }
+    .duration, .price, .installment { 
+      font-size: 0.92rem; 
+      padding: 7px 16px; 
+      border-radius: 30px; 
+      font-weight: 600; 
+    }
+    .duration { background: #1e3a8a; color: #93c5fd; }
+    .price { background: #166534; color: #86efac; }
+    .installment { background: #4338ca; color: #c4d0ff; font-size: 0.88rem; }
+    .level { 
+      font-size: 0.87rem; 
+      padding: 6px 13px; 
+      border-radius: 30px; 
+      font-weight: 600; 
+    }
+    .beginner { background: #14532d; color: #86efac; }
+    .intermediate { background: #78350f; color: #fcd34d; }
+    .advanced { background: #7f1d1d; color: #fda4af; }
+    .enroll-btn { 
+      background: #6366f1; 
+      color: white; 
+      padding: 12px 22px; 
+      border: none; 
+      border-radius: 10px; 
+      font-weight: 700; 
+      cursor: pointer; 
+      text-decoration: none; 
+      display: inline-block;
+      transition: all 0.3s;
+      margin-top: 8px;
+    }
+    .enroll-btn:hover { 
+      background: #4f46e5; 
+      transform: scale(1.05); 
+    }
+    .footer-note { 
+      text-align: center; 
+      margin-top: 80px; 
+      color: #a1b0d0; 
+      font-size: 1.05rem; 
+    }
+    .note { 
+      font-size: 0.9rem; 
+      color: #7c8bb8; 
+      margin-top: 18px; 
+    }
+    /* Smooth scrolling */
+    html { scroll-behavior: smooth; }
